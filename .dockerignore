@@ -1,0 +1,11 @@
+
+.git
+.env
+.env.*
+!.env.example
+node_modules
+tests
+vendor
+database/*.sqlite
+ecommerce_backup.sql
+backup_before_migration.sql
